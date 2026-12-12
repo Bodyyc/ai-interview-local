@@ -1,0 +1,3 @@
+# Local course materials
+
+Run `python fetch_transcripts.py` from the repository root after installing the transcript requirements. It saves accessible English captions here using each source ID. This is optional automation and may fail if captions are absent or requests are blocked. For missing captions, use YouTube's Show transcript feature and save the text manually as `SOURCE_ID.txt`. Keep any timestamps when available. Source 02 uses `02.md` for Anthropic Academy learning objectives and available course excerpts, with partial coverage recorded in `../sources.json`. Only download or copy materials you are authorized to use. Do not publish copyrighted transcripts or private course content in a public repository. Git ignores the course files in this directory.

@@ -1,0 +1,186 @@
+[
+  {
+    "id": "01",
+    "title": "Deep Dive into LLMs like ChatGPT",
+    "kind": "youtube",
+    "video_id": "7xTGNNLPyMI",
+    "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI"
+  },
+  {
+    "id": "02",
+    "title": "Anthropic Academy: What we mean by AI",
+    "kind": "reading",
+    "local_file": "02.md",
+    "coverage": "partial",
+    "coverage_note": "Learning objectives and available course excerpts from Anthropic Academy's AI Capabilities and Limitations course. Full lesson transcripts and readings are unavailable in this file.",
+    "url": "https://www.coursera.org/learn/ai-capabilities-and-limitations/supplement/MNWkJ/what-we-mean-by-ai"
+  },
+  {
+    "id": "03",
+    "title": "How Large Language Models Work",
+    "kind": "youtube",
+    "video_id": "5sLYAQS9sWQ",
+    "url": "https://www.youtube.com/watch?v=5sLYAQS9sWQ"
+  },
+  {
+    "id": "04",
+    "title": "AI, Machine Learning, Deep Learning and Generative AI Explained",
+    "kind": "youtube",
+    "video_id": "qYNweeDHiyU",
+    "url": "https://www.youtube.com/watch?v=qYNweeDHiyU"
+  },
+  {
+    "id": "05",
+    "title": "What are Transformers?",
+    "kind": "youtube",
+    "video_id": "ZXiruGOCn9s",
+    "url": "https://www.youtube.com/watch?v=ZXiruGOCn9s"
+  },
+  {
+    "id": "06",
+    "title": "What is a Context Window? Unlocking LLM Secrets",
+    "kind": "youtube",
+    "video_id": "-QVoIxEpFkM",
+    "url": "https://www.youtube.com/watch?v=-QVoIxEpFkM"
+  },
+  {
+    "id": "07",
+    "title": "Why Large Language Models Hallucinate",
+    "kind": "youtube",
+    "video_id": "cfqtFvWOfg0",
+    "url": "https://www.youtube.com/watch?v=cfqtFvWOfg0"
+  },
+  {
+    "id": "08",
+    "title": "AI Agents vs Business Rules: Which Should Make Decisions?",
+    "kind": "youtube",
+    "video_id": "i1ZmNUbRGD4",
+    "url": "https://www.youtube.com/watch?v=i1ZmNUbRGD4"
+  },
+  {
+    "id": "09",
+    "title": "What are Word Embeddings?",
+    "kind": "youtube",
+    "video_id": "wgfSDrqYMJ4",
+    "url": "https://www.youtube.com/watch?v=wgfSDrqYMJ4"
+  },
+  {
+    "id": "10",
+    "title": "What is a Vector Database?",
+    "kind": "youtube",
+    "video_id": "t9IDoenf-lo",
+    "url": "https://www.youtube.com/watch?v=t9IDoenf-lo"
+  },
+  {
+    "id": "11",
+    "title": "What is Retrieval-Augmented Generation?",
+    "kind": "youtube",
+    "video_id": "T-D1OfcDW1M",
+    "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M"
+  },
+  {
+    "id": "12",
+    "title": "Context Engineering vs. Prompt Engineering",
+    "kind": "youtube",
+    "video_id": "vD0E3EUb8-8",
+    "url": "https://www.youtube.com/watch?v=vD0E3EUb8-8"
+  },
+  {
+    "id": "13",
+    "title": "What is Tool Calling? Connecting LLMs to Your Data",
+    "kind": "youtube",
+    "video_id": "h8gMhXYAv1k",
+    "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k"
+  },
+  {
+    "id": "14",
+    "title": "MCP vs API: Simplifying AI Agent Integration with External Data",
+    "kind": "youtube",
+    "video_id": "7j1t3UZA1TY",
+    "url": "https://www.youtube.com/watch?v=7j1t3UZA1TY"
+  },
+  {
+    "id": "15",
+    "title": "What are AI Agents?",
+    "kind": "youtube",
+    "video_id": "F8NKVhkZZWI",
+    "url": "https://www.youtube.com/watch?v=F8NKVhkZZWI"
+  },
+  {
+    "id": "16",
+    "title": "Building AI Agents for Real-World Problems & Workflows",
+    "kind": "youtube",
+    "video_id": "4Vg2aVtrX8k",
+    "url": "https://www.youtube.com/watch?v=4Vg2aVtrX8k"
+  },
+  {
+    "id": "17",
+    "title": "What AI Agent Skills Are and How They Work",
+    "kind": "youtube",
+    "video_id": "Lg-meK5IU8Q",
+    "url": "https://www.youtube.com/watch?v=Lg-meK5IU8Q"
+  },
+  {
+    "id": "18",
+    "title": "The Four Types of Memory Every AI Agent Needs",
+    "kind": "youtube",
+    "video_id": "BacJ6sEhqMo",
+    "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo"
+  },
+  {
+    "id": "19",
+    "title": "What Are Large Reasoning Models?",
+    "kind": "youtube",
+    "video_id": "enLbj0igyx4",
+    "url": "https://www.youtube.com/watch?v=enLbj0igyx4"
+  },
+  {
+    "id": "20",
+    "title": "What Is an AI Stack?",
+    "kind": "youtube",
+    "video_id": "RRKwmeyIc24",
+    "url": "https://www.youtube.com/watch?v=RRKwmeyIc24"
+  },
+  {
+    "id": "21",
+    "title": "What Is a Prompt Injection Attack?",
+    "kind": "youtube",
+    "video_id": "jrHRe9lSqqA",
+    "url": "https://www.youtube.com/watch?v=jrHRe9lSqqA"
+  },
+  {
+    "id": "22",
+    "title": "What are Large Language Model Benchmarks?",
+    "kind": "youtube",
+    "video_id": "kDY4TodQwbg",
+    "url": "https://www.youtube.com/watch?v=kDY4TodQwbg"
+  },
+  {
+    "id": "23",
+    "title": "LLM as a Judge: Scaling AI Evaluation Strategies",
+    "kind": "youtube",
+    "video_id": "trfUBIDeI1Y",
+    "url": "https://www.youtube.com/watch?v=trfUBIDeI1Y"
+  },
+  {
+    "id": "24",
+    "title": "What is Explainable AI?",
+    "kind": "youtube",
+    "video_id": "jFHPEQi55Ko",
+    "url": "https://www.youtube.com/watch?v=jFHPEQi55Ko"
+  },
+  {
+    "id": "25",
+    "title": "What is Synthetic Data?",
+    "kind": "youtube",
+    "video_id": "HIusawrGBN4",
+    "url": "https://www.youtube.com/watch?v=HIusawrGBN4"
+  },
+  {
+    "id": "26",
+    "title": "Select the right AI use case for your business",
+    "kind": "youtube",
+    "video_id": "C1ecR-sIE1A",
+    "url": "https://www.youtube.com/watch?v=C1ecR-sIE1A"
+  }
+]

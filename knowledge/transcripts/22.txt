@@ -1,0 +1,105 @@
+What are Large Language Model Benchmarks?
+https://www.youtube.com/watch?v=kDY4TodQwbg
+
+[00:00] What if you were deciding between  multiple LLMs to perform a specific task,
+[00:04] and you want to find the best one that meets your needs?
+[00:06] Using an LLM benchmark can be an option.
+[00:10] LLM benchmarks are standardized frameworks
+[00:12] for assessing the performance of LLMs.
+[00:15] They supply a task that an LLM must accomplish,
+[00:18] evaluate the model's performance based on a specific metric,
+[00:21] and produce a score based on that metric.
+[00:25] Models can be evaluated on their capabilities,
+[00:27] which can include coding, translation,
+[00:31] or text summarization.
+[00:33] LLM benchmarks allow us to compare different models
+[00:36] to determine the best model for a specific task.
+[00:40] They also help us fine tune the model to improve its performance.
+[00:43] Now let's go into the main components of an LLM benchmark.
+[00:48] There are three main steps when it comes to executing an LLM benchmark.
+[00:53] The first step is setting up and preparing the sample data.
+[00:56] This is the data that we're actually going to use to test the LLM and evaluate its performance.
+[01:02] This can include things such as text documents
+[01:07] or coding problems, or even math problems,
+[01:14] depending on the use case.
+[01:17] The second part is actually testing the LLM.
+[01:22] Now we're going to test the LLM on the sample data.
+[01:25] And we can use either a few shot, a zero shot,
+[01:29] or a fine tuned approach depending on the use case.
+[01:33] This simply refers to how much data we're going to give the LLM,
+[01:38] or how many labeled examples we're going to give the LLM
+[01:42] before we test it.
+[01:43] And now the last and third part, and arguably the most important, is scoring.
+[01:48] We're going to use a metric to determine how the model's output
+[01:52] differs or resembles the expected solution.
+[01:56] Metrics that are commonly used include accuracy,
+[02:01] which measures the number of correct predictions,
+[02:06] recall, which measures the number of true positives,
+[02:10] and perplexity.
+[02:13] This measures how well a model predicts.
+[02:17] Usually one or more of these quantitative metrics are combined.
+[02:22] And while this is not an exhaustive list,
+[02:24] usually one or more of these quantitative metrics are combined
+[02:29] in order to have a comprehensive and more thorough evaluation of the model's performance.
+[02:34] Overall, using those metrics we create a score from 0 to 100,
+[02:40] which is the final evaluation score for this model.
+[02:43] Now let's look at applying what we've learned about benchmarks to an LLM example.
+[02:48] Let's say that Joe, Susie and Mark
+[02:51] are three candidates who all want to join the track team.
+[02:55] In order to join the track team,
+[02:57] they must complete a 200 meter race, a 400 meter race,
+[03:01] and an 800 meter race and
+[03:04] complete the race within a certain amount of time.
+[03:08] These three scores will be aggregated to get their final score.
+[03:12] Let's say that Joe is able to complete the 200 meter race,
+[03:16] the 400 meter race, and 800 meter,
+[03:19] and he gets a score of 100 because he completed all three races.
+[03:24] Susie was able to pass the 200 meter and the 400 meter,
+[03:29] but not the 800, and got a score of 66.
+[03:33] Unfortunately for Mark, he was able to pass the 200 meter,
+[03:37] but not 400 or 800 and got a score of 33.
+[03:43] Looking at these scores,
+[03:44] we can see that based on this benchmark that we've set
+[03:47] for the track team candidates,
+[03:49] Joe is the best candidate for joining the track team.
+[03:53] Now let's look at applying what we've learned about benchmarks to an LLM example.
+[03:58] Let's say that we have three LLMs.
+[04:00] And we want to evaluate and compare all three of these LLMs
+[04:04] on a science test.
+[04:06] We want to determine which model is the best
+[04:08] at answering questions on a specific science test,
+[04:11] and we're going to use that as a benchmark.
+[04:14] Let's say that we've prepared the data for this benchmark
+[04:17] and we've tested all of these LLMS,
+[04:19] and we're going to use accuracy as a metric.
+[04:22] Accuracy because it's quite easy to understand.
+[04:24] It's the number of correct problems answered,
+[04:27] so the number of problems that were answered correctly on the test.
+[04:32] Let's say that the first LLM, LLM 1, has an accuracy of 90%,.
+[04:39] Because its the only metric we're using, we'll just say that the score from 0 to 100 is 90.
+[04:45] LLM 2 has an accuracy of 70%, thus its score is 70.
+[04:51] LLM 3 has an accuracy of 30%, thus its score is 30.
+[04:58] Based on these scores,
+[04:59] which are based on the accuracy rate,
+[05:01] we can conclude from the accuracy alone
+[05:04] that LLM 1 is theoretically the best LLM
+[05:09] for answering questions on this specific science test.
+[05:13] However, LLM benchmarks can have some limitations.
+[05:17] For one, they may not be able to accurately capture edge cases
+[05:21] or very specific or unusual scenarios.
+[05:23] In those sorts of cases,
+[05:25] an LLM benchmark is actually not specific enough
+[05:28] to accurately capture the problem that we are trying to solve.
+[05:32] Number two, LLM benchmarks can actually be too specific,
+[05:36] and they can cause the model to overfit,
+[05:38] which is not necessarily a reflection of how the model will perform
+[05:41] on new or unseen data.
+[05:44] And number three, due to the nature of LLM benchmarks,
+[05:47] they have finite lifespans.
+[05:50] If a model reaches the highest possible score,
+[05:53] the benchmark itself will have to be altered.
+[05:55] This will result in new benchmarks being developed
+[05:58] as LLMs grow more advanced.
+[06:00] Despite these limitations, LLM benchmarks are a good option
+[06:03] for quickly evaluating different models on different types of tasks
+[06:07] and fine tuning models for improvement.

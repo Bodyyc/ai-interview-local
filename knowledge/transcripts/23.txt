@@ -1,0 +1,124 @@
+LLM as a Judge: Scaling AI Evaluation Strategies
+https://www.youtube.com/watch?v=trfUBIDeI1Y
+
+[00:00] How can you evaluate all of the texts that AI spits out?
+[00:03] Traditional metrics might not cut it for your task, and manual labeling
+[00:07] takes a really long time.
+[00:09] Enter LLM as a judge or LLMs judging other LLM outputs.
+[00:14] If you've ever manually tried labeling hundreds of outputs,
+[00:19] whether it be chatbot replies or summaries, you know that it's a lot of work.
+[00:24] Now imagine an AI that can scale, adapt
+[00:26] and explain its judgments.
+[00:29] In this video, we're going to look at how LLMs evaluate outputs.
+[00:34] The video's gonna be split into three parts: LLM-as-a-judge
+[00:36] strategies, some
+[00:38] benefits of using LLM as a judge and some drawbacks.
+[00:42] When it comes to reference-free evaluation, there
+[00:44] are two main ways to leverage LLM as a judge.
+[00:47] First, we have direct assessment,
+[00:51] in which you design a rubric.
+[00:56] And we also have pairwise comparison,
+[00:59] in which you ask the model: which
+[01:01] option is better,
+[01:04] A or B?
+[01:04] Let's start with direct assessment.
+[01:07] Suppose you're evaluating a bunch of outputs, summaries
+[01:10] for coherence and clarity.
+[01:12] If you're using direct assessment,
+[01:14] this hinges on designing a rubric.
+[01:17] So you might design a rubric where you ask:
+[01:19] is this summary clear and coherent? With two different options.
+[01:23] Yes, the summary is clear. No,
+[01:25] the summary is not clear.
+[01:27] Each of your outputs will be evaluated
+[01:29] based on the rubric that you've designed.
+[01:32] Now let's talk about pairwise comparison.
+[01:35] In pairwise comparison, your
+[01:36] focus is on comparing two different outputs
+[01:39] instead of assigning a standalone label like in direct assessment.
+[01:42] So in the clarity case, or if your focus is on clarity,
+[01:45] you're asking the model: which of these outputs is better?
+[01:49] Option A or option B? In the case where there's multiple outputs, you
+[01:53] can then use a ranking algorithm
+[01:55] to create a ranking of the overall comparisons.
+[01:58] Which of these strategies is better
+[02:00] for the task you're trying to accomplish? Well,
+[02:02] our user research on the newly open-sourced framework
+[02:06] EvalAssist showed that about half of the participants
+[02:08] prefer direct assessment for their ability to be clear
+[02:11] and have control over their rubric.
+[02:13] About a quarter preferred pairwise comparison,
+[02:16] especially for subjective tasks.
+[02:19] And the remainder of the participants preferred a combined approach
+[02:22] using direct assessment for compliance,
+[02:24] and then leveraging the ranking algorithm
+[02:26] that comes with the pairwise comparison to select the best output.
+[02:30] Ultimately, the choice was both task- and user- dependent. Now,
+[02:35] for some reasons why you might want to use LLM as a judge.
+[02:38] First it scales.
+[02:40] If you're generating hundreds
+[02:43] or even thousands of outputs with a variety of models and prompts,
+[02:47] you probably don't want to evaluate them all by hand. LLM
+[02:50] as a judge can handle that volume
+[02:53] and give you feedback and evaluations
+[02:55] in a structured way in a quick manner.
+[02:57] Second, LLM as a judge is also really flexible.
+[03:01] Traditional modes of evaluation are really rigid.
+[03:04] Rigid.
+[03:05] So let's say you build a rubric,
+[03:08] and you start evaluating a bunch of your outputs.
+[03:11] As you see more data,
+[03:13] it is really normal for your criteria to start shifting,
+[03:16] and you might want to make changes to your rubric. LLM
+[03:18] as a judge helps with the criteria-refinement process.
+[03:21] You can refine your prompts
+[03:23] and be really flexible in your evaluations.
+[03:27] And lastly, there's nuance.
+[03:29] Traditional metrics like blue and rouge focus on word overlap,
+[03:35] which is nice if you have a reference.
+[03:37] But what if you don't have a reference?
+[03:39] What if you want to ask a question like, is my output natural?
+[03:42] Does it sound human? LLM
+[03:44] as a judge lets you do these evaluations
+[03:47] on more subjective outputs without a reference.
+[03:50] But of course, there are drawbacks to using LLM as a judge.
+[03:54] Just like humans, LLM have their blind spots
+[03:58] and these are represented through different types of biases.
+[04:02] For example, there's positional bias.
+[04:04] And this means that an LLM will continue to favor an output,
+[04:09] even if the content is not necessarily better. So,
+[04:12] let's say, in the pairwise comparison case,
+[04:15] you're asking the model: which is better option A or option B?
+[04:18] And it continuously favors option
+[04:20] A regardless of what is represented by option A.
+[04:24] This means that it is expressing positional bias.
+[04:27] There's also verbosity bias,
+[04:29] and this happens when an evaluator
+[04:33] continuously favors output that is longer
+[04:36] regardless of its output.
+[04:38] Again, the longer output can be repetitive
+[04:42] or go off track, but the model will continuously favor it
+[04:45] because it sees length as quality.
+[04:48] This is verbosity bias.
+[04:50] There's also the case where a model might favor an output
+[04:54] because it recognizes that it created the output.
+[04:57] This is called self-enhancement bias.
+[04:59] So let's say you have a bunch of different outputs from different models.
+[05:02] And a model continuously favors an output that it created itself,
+[05:06] and the content is not necessarily better.
+[05:08] This is self-enhancement bias.
+[05:10] And so these sort of biases can skew skew your results.
+[05:14] For example, a model can favor an output because it's longer
+[05:18] or because it's in a particular position.
+[05:20] But it's not necessarily better.
+[05:22] But good frameworks are built to sort of
+[05:25] catch these mistakes.
+[05:27] For example, you can run positional swaps
+[05:29] and see if the judgment changes.
+[05:32] For example, changing one thing from position A to position B
+[05:35] and seeing if the model's output selection for which, which
+[05:39] is the best output changes.
+[05:41] Bias in LLMs doesn't mean that the system is completely broken. It
+[05:44] just means that you need to stay vigilant.
+[05:47] So if you're tired of manually evaluating output, LLM as
+[05:51] a judge might be a good option for scalable, transparent and nuanced evaluation.

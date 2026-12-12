@@ -1,0 +1,75 @@
+What is Explainable AI?
+https://www.youtube.com/watch?v=jFHPEQi55Ko
+
+[00:00] How do you know if you can trust the results of an AI model?
+[00:05] Let's say I've deployed a new AI model called "Fraud Detection".
+[00:14] Here it is.
+[00:14] You know what?
+[00:15] I spent a lot of time on this model.
+[00:17] It's got an input layer, an output layer, some hidden layers -- all connected together.
+[00:25] Now, this model analyzes all of your transactions. And this AI model of mine has flagged one of your transactions 
+[00:34] for a purchase of $100 at a coffee shop as potentially fraudulent.
+[00:42] You know, people can be fraudulent sometimes.
+[00:48] Now, how confident can you be that my AI model is probably right and that this transaction should be denied or investigated further?
+[00:58] Well, from the information I've given you, you can't possibly make that call.
+[01:03] You don't know anything about my AI model.
+[01:07] It's what's commonly referred to as a "black box".
+[01:12] And that's just impossible to interpret.
+[01:14] You have no idea what's going on in those calculations.
+[01:18] But here's the kicker -- me, the guy who created this beautiful AI algorithm, well, I have no idea either.
+[01:27] You see, when it comes to application of AI, not even the engineers or data scientists who create the algorithm 
+[01:35] can fully understand or explain what exactly is happening inside them for a specific instance and result.
+[01:44] But, thankfully, there is a solution to this problem.
+[01:48] Actually, we have plenty of solutions to plenty of problems!
+[01:52] Consider subscribing to the IBM Technology Channel to hear about those.
+[01:56] But the solution in this case, well, it's called Explainable AI, or XAI.
+[02:05] And it allows us humans to understand how an AI model comes up with its results.
+[02:14] And consequently build trust in those results.
+[02:19] Now the set up of XAI consists of three main methods -- the prediction accuracy and there's traceability.
+[02:36] And these two methods, they address technology requirements. And then we have decision understanding.
+[02:48] And decision understanding addresses human needs.
+[02:51] Now, prediction accuracy is clearly an important component in how successful the use of AI is in everyday operation.
+[02:59] By running simulations and comparing XAI output to the results in the training dataset, we can figure out prediction accuracy.
+[03:08] The most popular technique used for this is called Local Interpretable Model-agnostic Explanations, or LIME, 
+[03:19] which explains the prediction of classifiers by the machine learning algorithm.
+[03:26] Now, traceability can limit the way decisions can be made, setting up a narrower scope for machine learning rules and features.
+[03:34] One traceability technique is called DeepLIFT.
+[03:41] DeepLIFT stands for Deep Learning Important FeaTures,
+[03:48] which compares the activation of each neuron in the neural network
+[03:51] to its reference neuron showing traceability links and dependencies.
+[03:55] And then decision understanding is the, well, the human factor.
+[03:59] There are no fancy measurements here.
+[04:01] This is all about educating and informing teams to overcome distrust in AI and helping them understand how the decisions were made.
+[04:09] Now this can be presented to business users in the form of a dashboard.
+[04:17] And, for example, here, a dashboard could show the primary factors why a transaction was flagged as fraudulent 
+[04:23] and the extent to which those factors influenced the decision.
+[04:28] Was it the transaction amount?
+[04:29] Was it the location where the transaction took place and so forth?
+[04:34] And further, this dashboard can show the minimum changes that will be required for the AI to produce a different outcome.
+[04:42] So, if the transaction amount of, let's say, $100 was a significant factor, and we showed that in the dashboard --
+[04:49] how much lower would that amount have to be for the AI to have made a different decision?
+[04:54] Let's say, flagged the transaction as non-fraudulent.
+[04:57] But, you see, explainable AI is more than just building trust in the AI model.
+[05:03] It's also about troubleshooting and improving model performance.
+[05:08] It allows us to investigate model behaviors through tracking model insights on deployment status, fairness, quality and drift --
+[05:16] because AI model's performance can indeed drift.
+[05:21] And by that we mean, it can degrade over time, because production data differs from training data.
+[05:29] By using explainable AI, you can analyze your model and generate alerts when models deviate from the intended outcomes and perform inadequately.
+[05:39] Such as, well, a bunch of false positive fraud alerts.
+[05:43] From there, analysts can understand what happened when deviations persist.
+[05:48] And we've talked already about financial services as a use case.
+[05:56] But there are plenty of use cases across many industries that we can apply this to.
+[06:02] So, for example, let's consider healthcare.
+[06:06] And with healthcare, XAI can accelerate diagnostics and image processing and streamline the pharmaceutical approval process.
+[06:17] Or, how about in the field of criminal justice?
+[06:23] With criminal justice, XAI can accelerate resolutions on DNA analysis, or prison population analysis, or crime forecasting.
+[06:33] Explainability can help developers ensure that the system is working as expected,
+[06:39] meet regulatory standards, and even allow a person affected by a decision to challenge that outcome.
+[06:46] So, when I deny or approve that $100 transaction of yours, you can understand how I came to that decision.
+[06:56] And perhaps I can also suggest where to find a more moderately priced coffee shop.
+[07:02] And that's a wrap.
+[07:04] As you may have heard, we're on the lookout for new topics that are of interest to you.
+[07:08] So, if you have topics in mind we could address in future videos, hit us up in the comments.
+[07:15] Thanks for watching.
+[07:18] If you have any questions, please drop us a line below.
+[07:20] And if you want to see more videos like this in the future, please Like and Subscribe.

@@ -1,0 +1,109 @@
+Select the right AI use case for your business
+https://www.youtube.com/watch?v=C1ecR-sIE1A
+
+[00:02] In football, you have a quarterback, or
+[00:04] in proper football, you have your
+[00:05] playmaker, your number ten. Even a
+[00:08] curling side has a skipper. In any team
+[00:10] sport, there's somebody on the field
+[00:12] organizing the approach and calling the
+[00:13] shots based on the specific situation in
+[00:16] that moment. X's and O's, ones and
+[00:18] zeros. What's the right play?
+[00:21] Welcome to AI Academy. My name is
+[00:23] Nicolas Renaud. I'm the chief AI
+[00:25] engineer at IBM Client Engineering. And
+[00:27] if you think of implementing AI as a
+[00:29] sport, that's my job. I'm the captain.
+[00:32] I look at the circumstances of a
+[00:33] specific business use case, assess the
+[00:35] reality, and call the play for the team.
+[00:38] What's the right AI approach to get my
+[00:40] clients to win? And winning in business
+[00:43] means getting better outcomes and the
+[00:44] best return on investment.
+[00:46] Gen AI is the hottest topic in business
+[00:49] right now. But spoiler alert, it's not
+[00:51] always the right play for every use
+[00:53] case. And I'm going to tell you why.
+[00:55] Right now, the world is hyper-focused on
+[00:58] generative AI. But if you're
+[00:59] implementing AI for your business, then
+[01:01] you really need to think about your use
+[01:03] case and whether it's right for Gen AI,
+[01:05] or whether it's better suited to another
+[01:07] AI technique or tool. Otherwise, you
+[01:10] could be calling the wrong play or
+[01:11] actively working against your team
+[01:13] getting that big win.
+[01:15] In business speak, that means missed
+[01:16] opportunity, money lost, and brand
+[01:18] damage.
+[01:19] That's why it's so important with AI
+[01:21] that you're implementing it correctly.
+[01:23] And that starts with matching the
+[01:24] business problem to the right tool,
+[01:26] technique, or solution, AI included. For
+[01:29] example, lots of businesses want to
+[01:30] generate a financial forecast, but
+[01:32] that's not typically going to require a
+[01:34] Gen AI solution, especially when there's
+[01:36] models that can do that for a fraction
+[01:38] of the cost. And other businesses want
+[01:40] to use Gen AI for optimization.
+[01:43] But there's other well-established
+[01:45] patterns which don't require as much
+[01:47] work.
+[01:47] That's a really important thing to
+[01:49] understand. You need to avoid the
+[01:50] temptation to use Gen AI where existing
+[01:53] tools already work well.
+[01:55] Now, you do need to be thinking about
+[01:57] and investing in Gen AI and AI in
+[01:58] general, but to think about tech to
+[02:01] problem and problem to tech. And what I
+[02:04] mean by this is that when you have a
+[02:05] business problem, you find the right
+[02:07] tech to solve it. And if you've already
+[02:09] invested in Gen AI, AI, or machine
+[02:11] learning technology, you explore the use
+[02:13] cases that can be addressed using your
+[02:15] existing investments. This is the key to
+[02:17] optimizing total cost of ownership and
+[02:19] ROI for your AI. When you're figuring
+[02:21] all this out and working through which
+[02:23] tech to match to what problem, you need
+[02:25] to keep four considerations in mind.
+[02:28] First, needs. Do you really need Gen AI
+[02:31] for this project or can your existing ML
+[02:33] or AI technologies do the trick and
+[02:35] offer a lower total cost of ownership?
+[02:38] Second, capabilities. Do you have the
+[02:40] right capabilities in place for this?
+[02:43] Third, integration. If you adopted the
+[02:45] technology, how would it work alongside
+[02:47] your existing IT stack? And fourth,
+[02:50] skills. Do you have the right mix of
+[02:52] skills to take advantage of Gen AI here?
+[02:54] Ultimately, picking the right use case
+[02:56] for Gen AI, AI, and machine learning
+[02:58] tools requires paying attention to a lot
+[03:00] of moving parts. You need to make sure
+[03:02] the best technology is solving the right
+[03:04] problem. Be on the lookout for
+[03:05] repeatable patterns. Consider your
+[03:07] existing data architecture and look at
+[03:09] what's happening elsewhere in your
+[03:10] business. And you need to do all of
+[03:12] these things at the same time. That's
+[03:14] why finding a use case is like making
+[03:16] the right call for a play on the field.
+[03:18] You go out there with all the
+[03:19] information you can gather, but you need
+[03:21] to be prepared to assess conditions on
+[03:23] the ground and make changes as you face
+[03:25] reality. That's how you win.
+[03:27] Check out the AI Academy archives for
+[03:29] deep dives into other aspects of AI for
+[03:31] business and watch this space for future
+[03:33] episodes.

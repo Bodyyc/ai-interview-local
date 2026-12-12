@@ -1,0 +1,88 @@
+What Is an AI Stack?
+https://www.youtube.com/watch?v=RRKwmeyIc24
+
+[00:00] Whether you're building an experimental prototype for your own personal use, or creating an
+[00:05] application to power an entire organization, there are key components of the AI technology stack
+[00:12] that you must get right to build AI systems that can do more than just generate answers but solve
+[00:17] real, meaningful problems. Say, for instance, I'm building an AI-powered application to help drug
+[00:22] discovery researchers understand and analyze the latest scientific papers in their domain. Maybe it
+[00:28] starts with a model that I recently heard about that is supposed to be better
+[00:35] at highly complex tasks like that of a PhD researcher. Model is an important layer of the
+[00:41] stack, but it's just one piece of the puzzle. There's also the infrastructure that that model
+[00:48] will run on, because not all LLMs, large language models, can run on
+[00:54] standard enterprise CPU-based servers, and not all are small enough to run on a laptop. So it
+[01:01] matters what infrastructure you have access to and how you choose to deploy it. Next is data
+[01:08] because in this example, the whole point is to help scientists understand the latest papers in
+[01:14] their field. And models typically have a knowledge cutoff date. So if we want to talk about papers
+[01:20] from, say, the past three months, that means we have to provide the AI system with extra data.
+[01:26] That will be the data layer. Next would be the orchestration layer. Because to do
+[01:33] a complex task like this probably is going to require more than simply providing a large prompt
+[01:40] into the AI system and getting an output, a single output, out. Instead, we'll want to break that user
+[01:45] query up into different parts. Help um, plan how the AI solution is going to actually
+[01:53] tackle this problem, what data it needs, and then do the summarization and creating an answer and
+[01:59] maybe even review that answer. Finally is the application layer. And this is because at the
+[02:06] end of the day, there's a user using this tool. So there will have to be an interface that defines
+[02:11] what the inputs will be and what the outputs will be. It might not be as simple as text in and text
+[02:16] out. And there's also the issue of integrations. So, will the actual results of this be something
+[02:21] that's integrated into other tools that this user uses? It's important to understand
+[02:28] all the layers of the AI stack, whether you're building a solution from scratch or using
+[02:34] solutions which might manage several of these layers for you as a service. This is because
+[02:39] across the stack, from the hardware, all the way up to the user interface level, the choices you make
+[02:45] will have important implications on your solution's quality, itsspeed, its cost and its
+[02:51] safety. When it comes to infrastructure, LLMs generally require AI-specific hardware,
+[02:58] specifically GPUs, and these can be deployed in one of three ways. The first would be on premise,
+[03:05] that is, assuming you have the means and resource to buy this kind of infrastructure yourself.
+[03:12] Second option would be cloud, and that would allow you to rent this capacity and be able to scale it
+[03:18] up or down as needed. Finally would be local, which usually means on your
+[03:25] laptop. Not all lap ... laptops can support LLMs of different sizes, but there are certainly LLMs on
+[03:32] the smaller end of the range that can be run on the kind of GPUs available in a standard laptop.
+[03:37] The next layer is models. So AI builders have plenty of choice when it comes to what model they
+[03:44] can use. One dimension to consider is whether the model is open
+[03:51] versus proprietary. Another dimension is the model
+[03:57] size. So we have large language models; we also have small language models that might
+[04:04] be lighter weight and able to fit on more lightweight hardware,uh, but might not have exactly
+[04:11] the same thinking capacity as a large language model and instead be specialized for more
+[04:15] specific things. Finally is specialization.
+[04:26] Which sometimes goes hand in hand with size. Some models might perform better on things like
+[04:31] reasoning or tool calling or generating code. Others might have different language strengths
+[04:37] than others. There are plenty of new models over 2 million already in model
+[04:44] catalogs, like Hugging Face that can serve any mix of these different needs that an AI builder might
+[04:50] have. The next layer of the stack is data. This breaks up into a few different components,
+[04:57] so the first would be data sources themselves to supplement the model's knowledge.
+[05:05] This could also include the pipelines to do any processing,
+[05:12] pre-processing, post-processing of that data, as well as vector
+[05:18] databases you may use. Or retrieval systems,
+[05:25] also known as RAG. Vector databases is the step where that external data is actually vectorized
+[05:32] into embeddings that are saved so your model can retrieve that context more quickly and augment it
+[05:37] with this additional knowledge that the base model does not have. That's important because base
+[05:42] models are usually trained on publicly available information, which might not always be complete to
+[05:47] accomplish the task that you have. You might need to supplement with additional data. The next layer
+[05:53] is orchestration, because building an AI system that does something more complex than
+[06:00] just generating text or answering questions requires breaking the initial user input down
+[06:06] into smaller tasks. Those can start with things like thinking,
+[06:13] using the model's reasoning ability to plan out how it will tackle the problem. That
+[06:20] can also include things like execution, where the model does tool calling
+[06:27] or function calling, as well as steps like
+[06:33] reviewing, where an LLM can actually provide its own critique of the initial generated
+[06:40] responses and initiate feedback loops to even improve those responses. This layer
+[06:47] is very quickly evolving, with new protocols like MCP and new architectures for how to best
+[06:53] orchestrate increasingly complex tasks.
+[06:56] Next is the application layer, so the most widely used AI systems do follow a pretty simple design of text in and text
+[07:06] out. But as we use these tools in our work in life, there are important features that become critical
+[07:12] for the actual usability of AI and these factors make up the application layer.
+[07:17] First factor is interfaces.
+[07:23] The most classic interface is text in and text out,
+[07:28] but there are other modalities that can be very valuable for certain tasks too, like image, audio,
+[07:38] numerical data sets, and plenty of other custom data formats.
+[07:44] Also, in the interface,
+[07:45] it's really important to keep in mind the ability to do things like revisions or
+[07:51] citations so that when the user sees what the model comes up with, they have the ability to edit
+[07:58] that or inquire on it further. The second consideration is integrations, and that
+[08:05] comes both in the form of integrations, of allowing other tools that the user uses to
+[08:12] actually send inputs to the AI system, or to take the
+[08:19] model outputs and automate how that gets integrated into some of the tools that they use
+[08:25] in their day-to-day work. All together, these layers of the AI stack, from the
+[08:32] hardware to the models, the data you use, how you orchestrate it, and the application and the
+[08:37] usability of it, matter because when we have a clear understanding of how they fit together, we
+[08:43] can see what's truly possible and make practical choices to design AI systems that are reliable,
+[08:49] effective and aligned to our real-world needs.

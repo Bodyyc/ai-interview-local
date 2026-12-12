@@ -1,0 +1,97 @@
+Why Large Language Models Hallucinate
+https://www.youtube.com/watch?v=cfqtFvWOfg0
+
+[00:00] I'm going to state three facts.
+[00:02] Your challenge is to tell me how they're related; they're all space in aviation theme, but that's not it.
+[00:07] So here we go! Number one-- the distance from the Earth to the Moon is 54 million kilometers.
+[00:13] Number two-- before I worked at IBM, I worked at a major Australian airline.
+[00:18] And number three-- the James Webb Telescope took the very first pictures of an exoplanet outside of our solar system.
+[00:25] What's the common thread?
+[00:27] Well, the answer is that all three "facts" are an example of an hallucination of a large language model, otherwise known as an LLM.
+[00:45] Things like chatGPT and Bing chat.
+[00:49] 54 million K, that's the distance to Mars, not the moon.
+[00:53] It's my brother that works at the airline, not me.
+[00:55] And infamously, at the announcement of Google's LLM, Bard, it hallucinated about the Webb telescope.
+[01:02] The first picture of an exoplanet it was actually taken in 2004.
+[01:06] Now, while large language models can generate fluent and coherent text on various topics and domains,
+[01:13] they are also prone to just "make stuff up". Plausible sounding nonsense! So let's discuss, first of all, what a hallucination is.
+[01:29] We'll discuss why they happen.
+[01:33] And we'll take some steps to describe how you can minimize hallucinations with LLMs.
+[01:43] Now hallucinations are outputs of LLMs that deviate from facts or contextual logic,
+[01:49] and they can range from minor inconsistencies to completely fabricated or contradictory statements.
+[01:55] And we can categorize hallucinations across different levels of granularity.
+[02:00] Now, at the lowest level of granularity we could consider sentence contradiction.
+[02:11] This is really the simplest type, and this is where an LLM generates a sentence that contradicts one of the previous sentences.
+[02:18] So "the sky is blue today."
+[02:21] "The sky is green today." Another example would be prompt contradiction.
+[02:31] And this is where the generated sentence contradicts with the prompt that was used to generate it.
+[02:38] So if I ask an LLM to write a positive review of a restaurant and its returns, "the food was terrible and the service was rude,"
+[02:46] ah, that would be in direct contradiction to what I asked.
+[02:51] Now, we already gave some examples of another type here, which is a factual contradictions.
+[02:58] And these factual contradictions, or factual error hallucinations, are really just that-- absolutely nailed on facts that they got wrong.
+[03:06] Barack Obama was the first president of the United States-- something like that.
+[03:11] And then there are also nonsensical or otherwise irrelevant kind of information based hallucinations
+[03:21] where it just puts in something that really has no place being there. Like "The capital of France is Paris."
+[03:27] "Paris is also the name of a famous singer." Okay, umm, thanks?
+[03:32] Now with the question of what LLMs hallucinations are answered, we really need to answer the question of why.
+[03:41] And it's not an easy one to answer,
+[03:43] because the way that they derive their output is something of a black box, even to the engineers of the LLM itself.
+[03:51] But there are a number of common causes.
+[03:54] So let's take a look at a few of those.
+[03:57] One of those is a data quality.
+[04:02] Now LLMs are trained on a large corpora of text that may contain noise, errors, biases or inconsistencies.
+[04:09] For example, some LLMs were trained by scraping all of Wikipedia and all of Reddit.
+[04:15] It is everything on Reddit 100% accurate?
+[04:18] Well, look, even if it was even if the training data was entirely reliable,
+[04:23] that data may not cover all of the possible topics or domains the LLMs are expected to generate content about.
+[04:30] So LLMs may generalize from data without being able to verify its accuracy or relevance.
+[04:37] And sometimes it just gets it wrong.
+[04:40] As LLM reasoning capabilities improve, hallucinations tend to decline.
+[04:47] Now, another reason why hallucinations can happen is based upon the generation method.
+[04:56] Now, LLMs use various methods and objectives to generate text such as beam search,
+[05:01] sampling, maximum likelihood estimation, or reinforcement learning. And these methods and these objectives may introduce biases
+[05:10] and tradeoffs between things like fluency and diversity, between coherence and creativity, or between accuracy and novelty.
+[05:18] So, for example, beam search may favor high probability, but generic words over low probability, but specific words.
+[05:29] And another common cause for hallucinations is input context.
+[05:33] And this is one we can do something directly about as users.
+[05:39] Now, here, context refers to the information that is given to the model as an input prompt.
+[05:44] Context can help guide the model to produce the relevant and accurate outputs,
+[05:49] but it can also confuse or mislead the model if it's unclear or if it's inconsistent or if it's contradictory.
+[05:55] So, for example, if I ask an LLM chat bot, "Can cats speak English?"
+[06:01] I would expect the answer "No, and do you need to sit down for a moment?".
+[06:07] But perhaps I just forgotten to include a crucial little bit of information, a bit of context that this conversation thread
+[06:15] is talking about the Garfield cartoon strip, in which case the LLM should have answered,
+[06:21] "Yes, cats can speak English and that cat is probably going to ask for second helpings of lasagna."
+[06:28] Context is important, and if we don't tell it we're looking for generated text suitable for an academic essay or a creative writing exercise,
+[06:37] we can't expect it to respond within that context.
+[06:41] Which brings us nicely to the third and final part-- what can we do to reduce hallucinations in our own conversations with LLMs?
+[06:50] So, yep, one thing we can certainly do is provide clear and specific prompts to the system.
+[07:01] Now, the more precise and the more detailed the input prompt,
+[07:04] the more likely the LLM will generate relevant and, most importantly, accurate outputs.
+[07:11] So, for example, instead of asking "What happened in World War Two?" That's not very clear.
+[07:16] It's not very specific.
+[07:17] We could say, "Can you summarize the major events of World War Two,
+[07:21] including the key countries involved in the primary causes of the conflict?"
+[07:24] Something like that that really gets at what we are trying to pull from this.
+[07:29] That gives the model a better understanding of what information is expected in the response.
+[07:35] We can employ something called active mitigation strategies.
+[07:43] And what these are are using some of the settings of the LLMs,
+[07:46] such as settings that control the parameters of how the LLM works during generation.
+[07:52] A good example of that is the temperature parameter, which can control the randomness of the output.
+[07:57] So a lower temperature will produce more conservative and focused responses,
+[08:02] while a higher temperature will generate more diverse and creative ones.
+[08:06] But the higher the temperature, the more opportunity for hallucination.
+[08:12] And then one more is multi-shot prompting.
+[08:20] And in contrast to single shot prompting where we only gave one prompt,
+[08:25] multi-shot prompting provides the LLM with multiple examples of the desired output format or context,
+[08:31] and that essentially primes the model, giving a clearer understanding of the user's expectations.
+[08:38] By presenting the LLM with several examples, we help it recognize the pattern or the context more effectively,
+[08:45] and this can be particularly useful in tasks that require a specific output format.
+[08:50] So, generating code, writing poetry or answering questions in a specific style.
+[08:56] So while large language models may sometimes hallucinate and take us on an unexpected journey, 54 million kilometers off target,
+[09:06] understanding the causes and employing the strategies to minimize those causes
+[09:13] really allows us to harness the true potential of these models and reduce hallucinations.
+[09:20] Although I did kind of enjoy reading about my fictional career down under.
+[09:26] If you have any questions, please drop us a line below.
+[09:29] And if you want to see more videos like this in the future, please like and subscribe.
+[09:34] Thanks for watching.

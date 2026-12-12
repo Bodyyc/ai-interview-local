@@ -1,0 +1,156 @@
+What is Synthetic Data?
+https://www.youtube.com/watch?v=HIusawrGBN4
+
+[00:03] 2011. oh oh hey there I was I was just
+[00:06] listing all of the times that my team
+[00:09] Southampton football club have won the
+[00:13] Premier League
+[00:14] now now I should qualify this by saying
+[00:17] that these dates are uh
+[00:20] sadly what is known as something called
+[00:23] synthetic
+[00:27] data
+[00:29] which is uh a nice way of saying fake
+[00:33] sadly Southampton have never won the
+[00:35] Premier League
+[00:36] synthetic data is information that is
+[00:38] artificially generated rather than
+[00:40] produced by events in the real world
+[00:42] which sounds a little well worthless so
+[00:45] perhaps it would surprise you to learn
+[00:47] that synthetic data serves some very
+[00:49] real productive purposes and is
+[00:52] increasing in popularity so let's
+[00:55] discuss first of all number one a
+[00:58] definition
+[01:00] of What synthetic data
+[01:03] actually is then we'll take a look at
+[01:06] some uses
+[01:08] and some benefits of synthetic data why
+[01:13] do you want all of this this fake data
+[01:15] around what can it do then we'll take a
+[01:18] look at number three
+[01:20] some challenges
+[01:23] of this whole approach and then number
+[01:26] four we'll take a look at actually how
+[01:29] to make some of this data which is the
+[01:33] generation component that is all what
+[01:35] we're going to talk about here with
+[01:36] synthetic data now synthetic data is
+[01:38] computer generated and it's derived from
+[01:40] existing data sets or from algorithms
+[01:43] and models to replicate the properties
+[01:45] and characteristics of real world data
+[01:47] and it's a broad term it covers a
+[01:50] variety of processes and techniques from
+[01:53] simple data synthesis all the way
+[01:55] through to deep learning models but why
+[01:59] do we need all of this fake daker well
+[02:01] well often the reason is that the real
+[02:04] data is either hard to come by or is
+[02:07] sensitive confidential information that
+[02:09] we can't readily get access to so now
+[02:12] I'm talking about things like
+[02:14] Finance so Financial
+[02:16] records those are going to be difficult
+[02:19] to get hold of and medical histories as
+[02:21] well things that might be confidential
+[02:24] so that really brings us into this idea
+[02:27] of talking about what advantages does
+[02:30] that bring well there are a number of
+[02:32] advantages so one of them is synthetic
+[02:35] data is cheap
+[02:38] easy to produce
+[02:41] and it also has the benefit of being
+[02:44] pretty good data specifically that this
+[02:47] data can be perfectly
+[02:50] labeled data so it is exactly defined as
+[02:54] we need it and real world data is after
+[02:58] neither of these things but what
+[03:01] possible use is it well that brings us
+[03:03] nicely to to section two uses and
+[03:06] benefits so a primary benefit lies in
+[03:09] the data hungry world of artificial
+[03:11] intelligence and machine learning a
+[03:13] model can be trained on plentiful
+[03:15] volumes of well labeled synthetic data
+[03:18] with the intention of ultimately
+[03:20] transferring the resulting machine
+[03:22] learning algorithms to real-world data
+[03:24] and according to Gartner by 2025 we will
+[03:28] need 70 percent
+[03:31] less real data to feed this hungry AI
+[03:36] pipeline now synthetic data will provide
+[03:38] domain specific well-labeled high volume
+[03:42] data at a reasonable cost and using
+[03:45] synthetic data things like fraud
+[03:46] detection algorithms can probe trained
+[03:49] models for security flaws and autonomous
+[03:51] vehicles can test drive scenarios on on
+[03:54] road layouts that don't actually exist
+[03:56] and synthetic data can be generated to
+[03:58] minimize bias that may exist in real
+[04:01] world data sets helping to make AI
+[04:02] models more fair accurate and
+[04:04] trustworthy so this all sounds great
+[04:07] synthetic data for all why even bother
+[04:10] with Messy real world data at all well
+[04:13] that brings us nicely to number three
+[04:15] challenges you see synthetic data can't
+[04:19] always accurately account for the
+[04:21] variety of real world factors but may
+[04:24] affect a model's performance it can't
+[04:26] replicate the kind of unanticipated
+[04:29] events that may occur in Real Life Look
+[04:31] if 10 years ago I generated synthetic
+[04:34] data for the next 10 winners of the
+[04:36] Premier League not many models would
+[04:39] have included Leicester city as winners
+[04:41] but Leicester city did win the Premier
+[04:43] League in 2015 despite starting that
+[04:46] season with five thousand to one odds
+[04:50] that they would win the title like they
+[04:52] say real life is often Stranger Than
+[04:54] Fiction
+[04:55] so how do you generate synthetic data
+[04:58] well the process is surprisingly
+[05:01] straightforward in a nutshell you'll
+[05:02] need to define the type of data you
+[05:04] require identify the data sources needed
+[05:07] and then generate the data according to
+[05:10] your specifications and the simplest
+[05:12] approach is to use some existing data
+[05:15] sets and then manipulate that to create
+[05:17] new examples so if we start here with an
+[05:20] existing data set we can perform some
+[05:23] sort of manipulation it might be that we
+[05:26] would add some noise into that data set
+[05:29] or we would transform some of that data
+[05:32] to create new data
+[05:35] there are also Advanced Techniques
+[05:38] things like generative adversarial
+[05:40] networks or Gans that we can use for
+[05:43] this which generate data by learning
+[05:46] from existing data and there are
+[05:47] synthetic data generators which use
+[05:49] mathematical and statistical methods to
+[05:51] generate data that follows specific
+[05:53] distributions
+[05:54] so synthetic data can be a powerful tool
+[05:57] allowing us to generate data that is
+[05:59] useful and an accurate approximation of
+[06:02] real-world data but we do have to be
+[06:05] aware of the potential pitfalls and
+[06:07] challenges associated with it
+[06:08] particularly when attempting to
+[06:09] replicate real world data and most
+[06:12] importantly don't trust any synthetic
+[06:16] data that emits Southampton from a list
+[06:18] of future Premier League winners
+[06:20] 2024
+[06:24] I mean
+[06:25] you never know
+[06:28] if you have any questions please drop us
+[06:30] a line below and if you want to see more
+[06:32] videos like this in the future please
+[06:34] like And subscribe thanks for watching

@@ -1,0 +1,136 @@
+What are Word Embeddings?
+https://www.youtube.com/watch?v=wgfSDrqYMJ4
+
+[00:00] A word on word embeddings.
+[00:03] Maybe a few words.
+[00:05] Word embeddings represent words as numbers,
+[00:08] specifically as numeric vectors,
+[00:12] in a way that captures the semantic relationships and contextual information.
+[00:17] So that means words with similar meanings are positioned
+[00:20] close to each other, and the distance and direction between vectors
+[00:24] encode the degree of similarity between words.
+[00:29] But why do we need to transform words into numbers?
+[00:33] The reason vectors are used to represent words is that
+[00:36] most machine learning algorithms are just incapable of processing
+[00:40] plain text in its raw form.
+[00:42] They require numbers as input to perform any task,
+[00:46] and that's where word embeddings come in.
+[00:48] So let's take a look at how word embeddings are used and the model is used to create them.
+[00:54] And let's start with a look at some applications.
+[00:55] Now what embeddings have become a fundamental tool
+[00:59] in the world of NLP.
+[01:02] That's natural language processing.
+[01:06] Natural language processing helps machines understand human language.
+[01:10] Word embeddings are used in various NLP tasks, so for example,
+[01:15] you'll find them used in text classification very frequently.
+[01:19] Now in text classification, word embeddings are often used in tasks such as
+[01:24] spam detection and topic categorization.
+[01:27] Another common task is NER,
+[01:31] that's an acronym for named entity recognition,
+[01:35] and there is used to identify and classify entities in text.
+[01:39] And an entity is like a name of a person or a place or an organization.
+[01:43] Now, word embeddings can also help with tasks
+[01:47] related to word similarity and word analogy tasks.
+[01:53] So, for example, the king is the queen as man is to a woman,
+[01:58] and then another example is in Q&A.
+[02:01] So question and answering systems
+[02:04] they can benefit from word embeddings for measuring semantic
+[02:08] similarities between words or documents for tasks like
+[02:11] clustering related articles, or finding similar documents, or
+[02:15] recommending similar items.
+[02:17] Now, word embeddings are created by trained models on a large corpus of text.
+[02:23] So maybe, like all of Wikipedia,
+[02:25] the process begins with preprocessing the text,
+[02:27] including tokenization and removing stopwords and punctuation.
+[02:31] A sliding context window identifies target and context words,
+[02:34] allowing the model to learn word relationships.
+[02:37] Then the model is trained to predict based on their context.
+[02:40] Positioning semantically similar words close together
+[02:43] in the vector space and throughout the training,
+[02:46] the model parameters are adjusted to minimize prediction errors.
+[02:50] So what does this look like?
+[02:53] Well, let's start with a super small corpus of just six words.
+[02:58] Here they are.
+[03:00] Now we'll represent each word as a three dimensional vector.
+[03:05] So each dimension
+[03:07] has a numeric value creating a unique vector for each word.
+[03:11] And these values represent the word's position
+[03:13] in a continuous three dimensional vector space.
+[03:15] And if you look closely, you can see that words with similar
+[03:20] meanings or contexts have similar vector representations.
+[03:24] So, for instance, the vectors for apple and for orange
+[03:28] are close together, reflecting this semantic relationship.
+[03:32] Likewise, the vectors for happy and sad have opposite directions,
+[03:36] indicating their contrasting meanings.
+[03:38] Now, of course, in real life, it's not this simple.
+[03:42] A corpus of six words isn't going to be too helpful in practice,
+[03:45] and actual word embeddings typically have hundreds of dimensions, not just three.
+[03:50] To capture more intricate relationships and nuances in meaning.
+[03:54] Now, there are two fundamental approaches to how word
+[03:58] embedding methods generate effective representations for words.
+[04:02] So let's take a look at some of these embedding methods.
+[04:06] And we'll start with the first one which is frequency.
+[04:12] So frequency based embeddings.
+[04:16] Now frequency based embeddings are word
+[04:19] representations that are derived from the frequency of words in a corpus.
+[04:24] They're based on the idea that the importance or the significance of a word
+[04:27] can be inferred from how frequently it occurs in the text.
+[04:31] Now, one such embedding of frequency based is called TF-IDF
+[04:39] that stands for Term Frequency Inverse Document Frequency.
+[04:43] TF-IDF highlights words that are frequent
+[04:47] within a specific document, but are rare across the entire corpus.
+[04:51] So, for example, in a document about coffee, TF-IDF would emphasize words
+[04:56] like espresso or cappuccino, which might appear often
+[05:00] in that document, but rarely in others about different topics.
+[05:04] Common words like the or and, which appear frequently across all documents,
+[05:09] would receive low TF-IDF based scores.
+[05:14] Now another embedding type
+[05:17] is called prediction based embeddings
+[05:21] and prediction based embeddings.
+[05:24] They capture semantic relationships and contextual information between words.
+[05:29] So, for example, in the sentences, "the dog is barking loudly." and "the dog is wagging its tail."
+[05:36] A prediction based model would learn to associate dog
+[05:40] with words like bark, wag, and tail.
+[05:43] This allows these models to create a single fixed representation
+[05:47] for dog that encompasses various, well, dog related concepts.
+[05:51] Prediction based embeddings.
+[05:53] They excel at separating words with close meanings,
+[05:56] and can manage the various senses in which a word may be used.
+[06:00] Now there are various models for generating word embeddings.
+[06:05] One of the most popular is called word2vec
+[06:10] that was developed by Google in 2013.
+[06:13] Now word2vec has two main architectures.
+[06:17] There's something called c b, o, w
+[06:21] and there's something called skip-gram,
+[06:24] and CBOW, that's an acronym for Continuous Bag of Words.
+[06:29] Now CBOW predicts a target word based on its surrounding context words.
+[06:34] Well, skip-gram does the opposite,
+[06:36] predicting the context words given a target word.
+[06:39] Now another popular method is called GLOVE.
+[06:43] Also an acronym, that one stands for Global Vectors for Word Representation.
+[06:49] That was created at Stanford University in 2014
+[06:52] and that uses co-occurrence statistics to create word vectors.
+[06:56] Now, these models, they differ in their approach.
+[06:59] What's a vec that focuses on learning from the immediate context around each word?
+[07:03] While glove takes a broader view by analyzing
+[07:06] how often words appear together across the entire corpus,
+[07:10] then uses this information to create word vectors.
+[07:13] Now, while these two word embedding models continue to be valuable tools in NLP,
+[07:19] the field has seen some significant advances with the emergence
+[07:21] of new tech, particularly transformers.
+[07:25] While traditional word embeddings assign a fixed vector to each word,
+[07:29] transformer models use a different type of embedding,
+[07:33] and it's called a contextual based embedding.
+[07:37] Now, contextual based embeddings are where
+[07:40] the representation of a word changes based on its surrounding context.
+[07:45] So, for example, in a transformer model,
+[07:47] the word bank would have different representations in the sentence
+[07:50] I'm going to the bank to deposit money and I'm sitting on the bank of a river.
+[07:56] This context sensitivity allows these models to capture
+[07:59] more nuanced meanings and relationships between words, which has led to all sorts
+[08:03] of improvements in the various fields of NLP tasks.
+[08:08] So that's word embeddings,
+[08:10] from simple numeric vectors to complex representations.
+[08:15] Word embeddings have revolutionized how machines understand and process human language.
+[08:20] Proving that transforming words into numbers is indeed a powerful tool
+[08:25] for making sense of our linguistic world.

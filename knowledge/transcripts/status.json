@@ -1,0 +1,135 @@
+[
+  {
+    "id": "01",
+    "title": "Deep Dive into LLMs like ChatGPT",
+    "status": "downloaded"
+  },
+  {
+    "id": "02",
+    "title": "Anthropic Academy: What we mean by AI",
+    "status": "present (partial)",
+    "local_file": "02.md",
+    "coverage": "partial",
+    "coverage_note": "Learning objectives and available course excerpts from Anthropic Academy's AI Capabilities and Limitations course. Full lesson transcripts and readings are unavailable in this file."
+  },
+  {
+    "id": "03",
+    "title": "How Large Language Models Work",
+    "status": "downloaded"
+  },
+  {
+    "id": "04",
+    "title": "AI, Machine Learning, Deep Learning and Generative AI Explained",
+    "status": "downloaded"
+  },
+  {
+    "id": "05",
+    "title": "What are Transformers?",
+    "status": "downloaded"
+  },
+  {
+    "id": "06",
+    "title": "What is a Context Window? Unlocking LLM Secrets",
+    "status": "downloaded"
+  },
+  {
+    "id": "07",
+    "title": "Why Large Language Models Hallucinate",
+    "status": "downloaded"
+  },
+  {
+    "id": "08",
+    "title": "AI Agents vs Business Rules: Which Should Make Decisions?",
+    "status": "downloaded"
+  },
+  {
+    "id": "09",
+    "title": "What are Word Embeddings?",
+    "status": "downloaded"
+  },
+  {
+    "id": "10",
+    "title": "What is a Vector Database?",
+    "status": "downloaded"
+  },
+  {
+    "id": "11",
+    "title": "What is Retrieval-Augmented Generation?",
+    "status": "downloaded"
+  },
+  {
+    "id": "12",
+    "title": "Context Engineering vs. Prompt Engineering",
+    "status": "downloaded"
+  },
+  {
+    "id": "13",
+    "title": "What is Tool Calling? Connecting LLMs to Your Data",
+    "status": "downloaded"
+  },
+  {
+    "id": "14",
+    "title": "MCP vs API: Simplifying AI Agent Integration with External Data",
+    "status": "downloaded"
+  },
+  {
+    "id": "15",
+    "title": "What are AI Agents?",
+    "status": "downloaded"
+  },
+  {
+    "id": "16",
+    "title": "Building AI Agents for Real-World Problems & Workflows",
+    "status": "downloaded"
+  },
+  {
+    "id": "17",
+    "title": "What AI Agent Skills Are and How They Work",
+    "status": "downloaded"
+  },
+  {
+    "id": "18",
+    "title": "The Four Types of Memory Every AI Agent Needs",
+    "status": "downloaded"
+  },
+  {
+    "id": "19",
+    "title": "What Are Large Reasoning Models?",
+    "status": "downloaded"
+  },
+  {
+    "id": "20",
+    "title": "What Is an AI Stack?",
+    "status": "downloaded"
+  },
+  {
+    "id": "21",
+    "title": "What Is a Prompt Injection Attack?",
+    "status": "downloaded"
+  },
+  {
+    "id": "22",
+    "title": "What are Large Language Model Benchmarks?",
+    "status": "downloaded"
+  },
+  {
+    "id": "23",
+    "title": "LLM as a Judge: Scaling AI Evaluation Strategies",
+    "status": "downloaded"
+  },
+  {
+    "id": "24",
+    "title": "What is Explainable AI?",
+    "status": "downloaded"
+  },
+  {
+    "id": "25",
+    "title": "What is Synthetic Data?",
+    "status": "downloaded"
+  },
+  {
+    "id": "26",
+    "title": "Select the right AI use case for your business",
+    "status": "downloaded"
+  }
+]

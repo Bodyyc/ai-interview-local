@@ -1,0 +1,114 @@
+AI Agents vs Business Rules: Which Should Make Decisions?
+https://www.youtube.com/watch?v=i1ZmNUbRGD4
+
+[00:00] Both business rules and AI agents are ways to automate a decision.
+[00:05] So maybe that's to approve a refund or maybe to flag a transaction, but they go about this in different ways.
+[00:12] So my question to you is this.
+[00:15] Have AI agents superseded business rules or do they both have their place?
+[00:23] And what's the difference between these things anyway?
+[00:26] Well, let's start with business rules.
+[00:29] And business rules run in a business rules engine.
+[00:35] That has logic that a person wrote down explicitly, a person like me.
+[00:41] So here's a business rule.
+[00:43] We could say, if we have an order that is less than 30 days old, and we also have a condition here, which is the item.
+[00:59] Was not marked as a final sale.
+[01:05] So if and, and we've got a then, the then is we would actually approve the refund.
+[01:16] That is a business rule and that rule has conditions and an action.
+[01:23] Now an AI agent doesn't necessarily work from rules that are written down.
+[01:28] It works a bit differently because with an AI agent you give it a goal
+[01:33] and you give it some context of the situation and you also give it access to some tools that it's allowed to call.
+[01:44] And the agent works out the steps itself.
+[01:47] So instead of providing rules for a refund it's more like hey here's the customer
+[01:53] and here's the order policy and here's the customer's order history.
+[02:00] Now you sort it out Mr. AI agent, it's up to you.
+[02:04] So which one should be making the decision?
+[02:08] Well, one thing about a rules engine is you get a consistent and predictable answer.
+[02:14] It checks against conditions, against facts.
+[02:17] So if the fact is that an order let's say is 12 days old, that's a fact.
+[02:25] And if there is a fact that the order was not marked as a final sale, well then the condition comes from the rule.
+[02:34] It's under 30 days, it was not a final sale, both are true.
+[02:39] So the rule resolves as approve this condition, approve the refund.
+[02:46] There's not any guesswork here because it's simple boolean logic.
+[02:49] The order is either under 30 days or it is not and that's what deterministic means,
+[02:57] the output is a fixed function of the input and business rules are deterministic.
+[03:04] Now AI agents don't work like this because they are built with large language models
+[03:11] and we know that a large language model predicts next tokens.
+[03:17] So given the order and the policy and the goal,
+[03:21] the model works out a response from patterns that it's picked up in training and it's doesn't necessarily fix on one final answer.
+[03:29] It's working from a probability distribution over possible responses and picking from it.
+[03:36] So for something like this, approve is still the most likely outcome, but
+[03:41] deny as an outcome still has some probability as well.
+[03:45] And that makes AI agents probabilistic.
+[03:49] Whereas the rule engines evaluates a fixed condition.
+[03:53] The agent picks from a range of likely answers, which is why you can run the same request twice and get different calls.
+[04:01] So that's the split.
+[04:02] Rules engine, deterministic, the agent, probabilistic.
+[04:07] So when to use each one?
+[04:09] Well, business rules are used when the decision is well-defined, meaning you can define the logic ahead of time.
+[04:18] So the refund policies are pretty good example of that.
+[04:21] But then so is something like a loan eligibility check or an insurance pricing tier.
+[04:27] Anything where the inputs are structured and you already know what the answer should be.
+[04:34] And then in regulated work, there's another reason as well.
+[04:38] The rule that was processed is by its very definition, also the explanation.
+[04:42] A rules engine points at the exact condition that triggered the decision.
+[04:47] So that is great for audits.
+[04:50] And there's also determinism which helps with testing.
+[04:54] Each branch can be unit tested and it will behave the same way in production.
+[05:00] It also runs without a model call so there is no AI inference cost.
+[05:06] So there's lots of advantages here to business rules.
+[05:09] Now AI agents are for when the logic cannot be written down ahead of time
+[05:13] because the result all depends upon understanding the context of a situation.
+[05:21] Now the input can be messy or it can be unstructured or maybe there's just a case that nobody anticipated.
+[05:28] So should a refund actually be approved?
+[05:30] If it turns out I sent back my order of dumbbells for being too heavy, which is arguably the point of dumbbells.
+[05:40] That sort of thing is the wheelhouse of AI agents judgment, judging the merits of a reason for a return.
+[05:49] That's not really something that's easily captured in deterministic pre-defined rules.
+[05:56] So look, that's the the trade-off.
+[05:58] A rules engine only handles what was anticipated.
+[06:03] It will struggle to handle an input that nobody has a rule for, whereas an agent
+[06:07] will generalize because it's working from patterns instead of a fixed branch.
+[06:14] So back to the question we started with.
+[06:17] Have AI agents superseded business rules?
+[06:20] Well, in a lot of real systems, the answer is actually to run the two together.
+[06:25] It's just a hybrid approach where you end up using both.
+[06:30] So let's fill in this flow with a hybrid solution so we can see what it might look like.
+[06:37] So at the top here we start with the request which has come In.
+[06:44] And the first thing in the process flow is we're going to navigate to the rules engine.
+[06:52] So we'll come down to here.
+[06:55] Now why rules first and not an agent first?
+[06:59] Well, because rules are comparatively cheap and they're quick to run.
+[07:04] So the rules engines checks the request against the policy and then it will determine an action, basically what we should
+[07:13] do.
+[07:13] So the order is 12 days old, it's not a final sale.
+[07:16] That would mean it's under the auto approve limit.
+[07:19] And we are going to go down here to the final decision.
+[07:25] And that final decision will be to approve that request.
+[07:32] That's nice and easy.
+[07:34] And if something is clearly outside of the policy, then instead of approving that request, we would decline the request.
+[07:41] But that's the decision right there.
+[07:42] We're basically done.
+[07:44] And most refunds and decisions are gonna be clear cut like this.
+[07:49] It's only when the rules can't decide that the request instead will go down
+[07:54] this pass where it will be escalated and it's escalated to an AI agent.
+[08:03] And there's usually a couple of reasons for that kind of escalation.
+[08:08] Now the first is that the data itself is going to need some additional work.
+[08:13] So a rule needs clean structured facts to check like an order age or a final sale flag,
+[08:19] but plenty of refund requests they're going to turn up with data that's not all that clean.
+[08:24] They're going have a bunch of unstructured input like a a paragraph of free text or maybe a picture.
+[08:33] Rules engines they by and large work best with structured data, and the agent can also make use of tools as well.
+[08:42] Now it might call a vision model to look at that photo of a defective blender
+[08:47] or to to query the order system for the customer's purchase history for example, 
+[08:51] but the agent will work out which tools the situation calls for and in which order those tools
+[08:59] should be called and it does this without being scripted in advance.
+[09:03] So at that point an agent can recommend a decision of its own,
+[09:07] but it might not get the final word because its recommendation is then going to go down
+[09:14] to a set of deterministic guardrails where it will then be evaluated.
+[09:21] So a guardrail might specify where anything the agent green lights above
+[09:25] a certain threshold should actually route somewhere else.
+[09:28] It should go first of all to this box here which is human in the loop before the final decision is ultimately reached.
+[09:39] It's under a certain threshold it can go directly to the decision.
+[09:42] So we have the potential to check the agent's judgment with a real person in situations where the stakes are highest.
+[09:51] So no, agents have not superseded hard-coded business rules,
+[09:57] but they can work pretty well with them particularly when the data is messy
+[10:02] or when we need judgment or where tool calling can expand the context.
+[10:08] Ultimately, the two together can help make better decisions.

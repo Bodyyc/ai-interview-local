@@ -1,0 +1,157 @@
+Context Engineering vs. Prompt Engineering
+https://www.youtube.com/watch?v=vD0E3EUb8-8
+
+[00:00] I think by now most of us are familiar
+[00:03] with the term prompt engineering.
+[00:05] It's the process of crafting the input text used to prompt a large language model,
+[00:09] including instructions and examples and formatting cues. It's
+[00:11] what steers the LLM's behavior and output. Now,
+[00:15] context engineering, on the other hand,
+[00:19] is the broader discipline of programmatically
+[00:21] assembling everything the LLM sees during inference.
+[00:24] Now that includes prompts, but also retrieve documents and memory and tools—everything
+[00:30] needed to deliver accurate responses. So,
+[00:34] to demonstrate the difference,
+[00:36] let me introduce you to an agentic
+[00:38] AI model that I like to call Graeme.
+[00:41] Secret Agent Graeme.
+[00:44] Agent Graeme specializes in travel booking. So, if I send Graeme
+[00:48] this prompt, "Book me a hotel in Paris
+[00:51] for the DevOps conference next month," well,
+[00:53] the agent responds with "Sure thing.
+[00:56] The Best Western Paris Inn has great
+[00:58] wifi and free parking.
+[01:00] It's booked." Cool.
+[01:02] But the only trouble is the Best
+[01:04] Western is located in Paris, Kentucky, and
+[01:06] that DevOps conference is in Paris, France.
+[01:09] Now, you could argue that that's a failing of prompt engineering.
+[01:14] I wasn't specific on the location. But
+[01:16] it could also be seen
+[01:18] as a failing of context engineering
+[01:21] because if Agent Graeme here was just a little smarter, well,
+[01:25] they could have used a tool to check my calendar
+[01:28] or look up the conference online to find the right location.
+[01:30] So ... so let's try again with a follow-up prompt.
+[01:34] My conference is in Paris, France.
+[01:38] €900 a night. Ritz booked.
+[01:40] Champagne. Breakfast included.
+[01:42] Well, uh, wish me luck getting that one
+[01:44] approved through my company expense reimbursement system.
+[01:47] But Graeme here can't really be blamed for that one
+[01:51] because I didn't provide sufficient context.
+[01:54] I should have made my company's travel policy available to the agent.
+[01:58] Perhaps there's a JSON file specifying things
+[02:00] like maximum permissible hotel rates for the area.
+[02:03] So, prompt engineering—that's
+[02:05] the craft of wording the instruction itself.
+[02:08] And context engineering is the system-level
+[02:10] discipline of providing the model
+[02:12] with what it needs to plausibly accomplish the task.
+[02:16] So let's take a look at these two terms a bit closer.
+[02:19] And we'll start with the key techniques
+[02:21] that make prompt engineering effective.
+[02:24] Now this is part art, part science.
+[02:28] But there are several prompt engineering techniques
+[02:30] that are now widely adopted. So,
+[02:32] take for example, role assignment.
+[02:37] This tells the LLM who it should be.
+[02:40] So, you are a senior Python developer
+[02:43] reviewing code for security vulnerabilities. Well,
+[02:46] that produces vastly different outputs
+[02:48] than a more generic code review request.
+[02:51] The model adopts the expertise, the vocabulary
+[02:54] and the concerns of that persona that we asked for. Uh
+[02:58] ... another good technique
+[03:00] comes down to few shot examples. So,
+[03:04] this is show, don't
+[03:05] just tell. So,
+[03:07] providing 2 or 3 examples of input/output pairs ...
+[03:10] that helps the model understand your exact format and style requirements.
+[03:15] So, if you want JSON output with specific field names, well,
+[03:19] show it. Show it in the examples. Now,
+[03:23] before we had reasoning models trained on reinforcement
+[03:27] learning, a pretty popular prompt engineering
+[03:30] technique was called COT
+[03:32] or chain of thought prompting.
+[03:36] Now this forces the model to show its work. Adding
+[03:39] "let's think step by step" or "explain your reasoning"—that
+[03:43] prevents the LLM from jumping to conclusions.
+[03:46] And it's particularly powerful for complex reasoning tasks.
+[03:50] And then another technique is called
+[03:53] constraint setting.
+[03:55] Here you define boundaries explicitly. So,
+[03:58] "limit your response to only 100 words"
+[04:00] or "only use information from the provided context".
+[04:04] And that helps prevent the model
+[04:06] from going off on tangents.
+[04:08] Context engineering—that helps build dynamic, agentic
+[04:12] systems to orchestrate the entire agentic environment.
+[04:16] And let's take a look at some of the components of that.
+[04:18] Well, agentic AI.
+[04:20] First of all, it needs memory.
+[04:24] And memory management can be thought of in two
+[04:28] forms. So there's short-term memory ... that
+[04:32] might involve summarizing long conversations
+[04:34] to stay within context windows so that past conversations are not forgotten.
+[04:38] And then there's also long-term memory, and
+[04:42] that uses vector databases to retrieve things
+[04:45] like user preferences and past trips and learned patterns.
+[04:48] Then there is state management. Now,
+[04:52] this says where are we in a multi-step process? So,
+[04:57] if an agent is booking a complete trip—the flight,
+[04:59] the hotel, the ground transportation, all of it—
+[05:03] well, the agent needs to maintain state across these operations.
+[05:06] Did the flight booking succeed?
+[05:08] What's the arrival time for scheduling
+[05:10] the airport transfer? Stuff like that.
+[05:12] So, state ensures that the agent doesn't lose context mid task. Now,
+[05:18] another important component is retrieval augmented
+[05:22] generation or RAG,
+[05:25] that connects an agent to dynamic knowledge sources.
+[05:29] So, RAG uses hybrid search which combines
+[05:32] semantic and keyword matching based on context.
+[05:36] So, when retrieving your company's travel policy,
+[05:39] RAG isn't returning the entire travel policy document.
+[05:43] There's a lot of stuff that's just kind of irrelevant to the context in there.
+[05:47] So instead, it's picking out the relevant sections and the relevant exceptions
+[05:52] and returning only those contextually relevant parts
+[05:56] back to the agent.
+[05:58] And agents also need access to tools
+[06:03] so they can actually go out and do stuff.
+[06:06] So LLMs by themselves,
+[06:08] they can't check real databases or call APIs or execute code.
+[06:12] It's tools that bridge that gap, and a tool
+[06:15] might query a SQL database, or it might fetch live
+[06:18] pricing data, it might deploy infrastructure.
+[06:21] And where context engineering comes in
+[06:24] is in defining the interfaces that guide
+[06:26] the LLM toward the correct usage. And tool descriptions—
+[06:30] they specify what the tool does,
+[06:32] when to use it, and what constraints
+[06:35] apply. And prompt engineering? Well,
+[06:37] actually we should include that as well
+[06:39] because that is also part of
+[06:42] context engineering.
+[06:44] You can take a base
+[06:46] written prompt like "analyze security logs for anomalies".
+[06:50] You can take that as your prompt and then at runtime,
+[06:52] inject the prompt with current context,
+[06:55] like recent alerts and known false positives.
+[06:58] And all of those variables in the prompt,
+[07:00] they get populated from the states
+[07:02] and the memory and the RAG
+[07:04] retrievals. So, that final prompt might be 80% dynamic content from there
+[07:09] and 20% static instructions. So,
+[07:12] prompt engineering ... it gives you better questions.
+[07:15] Context engineering—that gives you better systems
+[07:18] when you combine them properly.
+[07:20] Hotel booked.
+[07:22] Paris, France.
+[07:23] Under budget. Near the venue.
+[07:25] Excellent. Thank you, Agent Graeme.
+[07:27] Pending approval from your manager, HR and finance.
+[07:30] Estimated approval time:
+[07:31] 6 to 8 weeks.
+[07:33] Uh, the conference is in two weeks.
+[07:36] Have you tried prompt engineering your manager?

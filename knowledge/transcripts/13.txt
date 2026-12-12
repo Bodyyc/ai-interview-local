@@ -1,0 +1,65 @@
+What is Tool Calling? Connecting LLMs to Your Data
+https://www.youtube.com/watch?v=h8gMhXYAv1k
+
+[00:00] So what is tool calling?
+[00:01] Tool calling is a powerful technique where you make the and context aware of real time data
+[00:06] such as databases or APIs. Typically used to call in via a chat interface.
+[00:12] So you would have your client application in one hand,
+[00:17] And an LLM team on the other side.
+[00:23] For your client application, you would send a set of messages
+[00:26] together with a tool definition to the LLM so you would have your messages here.
+[00:34] Together with your list of tools.
+[00:37] The LLM then look at both your message and the list of tools as going through recommends a tool you should call.
+[00:46] From your client application, you should call this tool and then supply the answer back to the  LLM
+[00:53] So it is still response will be interpreted by the LLM.
+[00:56] And this will either tell you the next tool to call or it will give you any final answer.
+[01:03] In your application, you're responsible for creating the tool definition.
+[01:08] So this tool definition includes a couple of things, such as the name of every tool.
+[01:13] It also includes a description for the tool.
+[01:16] So this is where you can give additional information about how to use the tool or when to use it
+[01:21] And it also includes the input parameters needed to make a tool call.
+[01:25] And the tools can be anything.
+[01:26] So the tools could be APIs or databases,
+[01:31] but it could also be code that you interpret via code interpreter.
+[01:38] So let's look at an example.
+[01:41] Assume you want to find the weather in Miami.
+[01:43] You might ask the LLM about the temperature in Miami.
+[01:49] You also provide a list of tools.
+[01:51] And one of these tools is the weather API.
+[01:56] The LLM will look at both your question, which is what is the temperature in Miami?
+[02:00] And we'll also look at the weather API.
+[02:02] And then based on the tool definition for the weather API, it's going to tell you how to call the weather tool.
+[02:08] So in here it's going to create a tool that you can use
+[02:11] right here on this side where you call the API to collect the weather information.
+[02:16] You would then supply the weather information back to the LLM.
+[02:19] So let's say it would be 71 degrees.
+[02:22] The LLM then we'll look at the tool response and then give the final answer, which might be
+[02:27] something in the trends of the weather in Miami is pretty nice. It's 71 degrees.
+[02:33] This has some downsides.
+[02:34] So when you do traditional tool calling, where you have an LLM and a client application, you could see the LLM hallucinate.
+[02:44] Sometimes the LLM can also make up incorrect tool calls.
+[02:49] That's why I also want to look at embedded tool calling.
+[02:52] We just looked at traditional tool calling.
+[02:54] A traditional tool calling has its flaws.
+[02:56] As I mentioned, The LLM could hallucinate or create incorrect tool calls.
+[03:00] That's why I also want to take a embedded tool calling into account.
+[03:04] With a medical calling, you use a library or framework to interact with the LLM and your tool definitions.
+[03:11] The library would be somewhere between your application and the large language model.
+[03:20] In the library, you would do the dual definition, which you would also execute at all goals.
+[03:26] Let's draw a line between these sections here.
+[03:28] So the library will contain your tool definition.
+[03:33] It would also contain the tool execution.
+[03:38] So when you send the message from your application to the large language model, it will go through the library.
+[03:43] So your message could still be what is the temperature in Miami?
+[03:51] The library will then append the tool definition and send your message together with the tools to the LLM
+[03:56] So this will be your message.
+[04:00] Plus your list of tools.
+[04:02] Instead of sending the tool to call to the application or the user, it will be sent to the library, which will then delete all execution.
+[04:11] And this way the library will provide you with the final answer, which could be at 71 degrees in Miami.
+[04:18] When you use embedded tool calling,
+[04:19] the LLM will no longer hallucinate as the library
+[04:23] to help you with it's tool calling or the embedded tool calling is going to take care of the total execution.
+[04:28] And we'll retry the two calls in case it's needed.
+[04:31] So in this video, we looked at both traditional tool calling and also embedded tool calling,
+[04:35] where a specially embedded tool calling will help you to prevent hallucination
+[04:39] or help you with the execution of tools, which could be APIs, databases or code.

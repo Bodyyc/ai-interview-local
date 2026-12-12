@@ -1,0 +1,194 @@
+What is a Vector Database?
+https://www.youtube.com/watch?v=t9IDoenf-lo
+
+[00:00] over the past year we can all agree that
+[00:02] AI applications have really captured the
+[00:05] imagination of everyone this
+[00:07] groundbreaking technology has really
+[00:09] revolutionalized how we will be
+[00:11] Computing now and also in the future now
+[00:14] as I took a deep dive to really
+[00:16] understand how what works in the
+[00:18] background it led me to find our topic
+[00:20] for today what is a vector database now
+[00:24] let's kind of take a stroll down memory
+[00:26] lane and let's look at some other
+[00:28] groundbreaking moments in technology
+[00:30] when it comes to the database area here
+[00:34] first we all know about SQL which stores
+[00:37] structured data in
+[00:39] tables been around for a couple of
+[00:42] decades I think we're all are aware of
+[00:44] that um and where it's been then came
+[00:47] non nosql which takes unstructured data
+[00:50] in the form of documents and this has
+[00:53] been great for a lot of uh real time web
+[00:58] applications as well as Big Data you
+[01:01] know that that really came about and
+[01:03] then the hint of mobile when we needed
+[01:05] to collapse a lot of these better rate
+[01:07] apis the graph which stores data in in
+[01:12] nodes and that's how it formulates a lot
+[01:14] of its
+[01:16] relationships which really takes us to
+[01:18] where we are now with the vector
+[01:20] database uh which is naturally all our
+[01:23] AI
+[01:25] applications very very useful and
+[01:27] supplemental to that so so now let's get
+[01:30] into the characteristics of a vector
+[01:33] database and when I started my research
+[01:35] I realized there are two major Concepts
+[01:38] that I had to really get down the first
+[01:41] is what is a
+[01:45] vector and the second is what is
+[01:48] in
+[01:52] embedding and I'm really going to
+[01:54] simplify things now think about a vector
+[01:58] as an array of data that gets put into
+[02:01] the database now any type of complex
+[02:03] object you put in whether it's images
+[02:06] text documents they all get represented
+[02:09] in some type of numerical value so I'm
+[02:12] going to say this as an
+[02:15] array all right and then at some point
+[02:18] as data scales up in order to keep the
+[02:20] relationships and naturally keep in mind
+[02:23] you're not only going to have user data
+[02:25] that you put in but this is really going
+[02:27] to be a database for a lot of your large
+[02:29] langage models to be able to store its
+[02:32] safe points um it's it its actual data
+[02:35] sets for comparison as we get to the use
+[02:38] cases here so the embedding is lots of
+[02:41] vectors that are staved in a
+[02:46] multi-dimensional i abbreviate that
+[02:48] their format where they can then be used
+[02:51] as groupings of vectors for data sets
+[02:54] that can really start to grow and go
+[02:56] from there now with this understanding
+[02:58] of vector and embeddings now we have the
+[03:02] proper context to really discuss the use
+[03:04] cases that really bring this to
+[03:07] technology to life now we have our large
+[03:09] language models and we've all interacted
+[03:12] with a chatbot in the past I think if
+[03:15] everybody that's the number one way
+[03:17] you've interacted especially if you've
+[03:19] actually used chat GPT and the major
+[03:22] thing that that uses is a concept called
+[03:24] natural language processing so let's
+[03:27] take this from our chat box
+[03:31] it's the number one I would say feature
+[03:33] that you'll see uh this being used um
+[03:36] and and it's going to work a lot by
+[03:38] taking the context of understanding the
+[03:40] semantics of conversation well that
+[03:42] model will be able to leverage a vector
+[03:45] database to keep its ever growing
+[03:47] database to understand a a car is is
+[03:51] similar to a engine or the relationships
+[03:54] between the terms that you have here now
+[03:56] I also have video and image recognition
+[03:59] we've all use these type of applications
+[04:01] to build AI art as they call it but
+[04:04] let's say with the voice
+[04:07] recognition the ability to take sound
+[04:09] waves or audio file and be able to
+[04:12] represent it as a numerical set of data
+[04:14] and then be able to make comparisons
+[04:16] about this equals this particular
+[04:19] semantics of speech all right um and
+[04:21] then also the last but not least let's
+[04:23] talk about search also very important we
+[04:27] may have similarity searches uh being
+[04:29] able to identify certain images you've
+[04:32] all we've all interacted with
+[04:33] recommendation engines all right so
+[04:36] search is another bit a one here and
+[04:39] we'll just
+[04:41] say the similarities all right let's
+[04:43] just summarize that there very important
+[04:46] thing of understanding when I'm
+[04:47] searching for what is related to that
+[04:50] those relationships can definitely be
+[04:52] represented
+[04:55] there now let's get into the benefits of
+[04:57] doing this cuz naturally if you did a
+[04:59] quick search on the internet you'll be
+[05:01] able to see the ability for you to
+[05:03] represent Vector data into some of these
+[05:06] other databases that I discussed earlier
+[05:08] SQL databases no SQL databases all right
+[05:12] but you truly get certain great benefits
+[05:15] when you use the direct Vector databases
+[05:17] to do that number one I would say is
+[05:22] flexibility now flexibility in the terms
+[05:25] to take any type of data whether it's
+[05:27] docs images uh
+[05:30] any type of text Data speech you kind of
+[05:32] heard a lot of the things I was
+[05:33] discussing that all these it doesn't
+[05:35] matter when you use different type of
+[05:37] database you may have to prepare your
+[05:39] data to go in that but with a vector
+[05:41] database it's very easy just to throw in
+[05:45] or insert a bunch of unstructured data
+[05:47] for comparison uh to see now once you
+[05:50] have data in be able to ingest any type
+[05:53] of data the second is the
+[05:58] scalability
+[06:00] all right being able to scale out to
+[06:03] millions and billions of data points of
+[06:05] vectors that you'll be able to have for
+[06:08] comparison and if you think about this
+[06:10] this is really where the power of large
+[06:12] large language models really comes to
+[06:14] shine with this extensive database that
+[06:17] it has for comparison and if you wanted
+[06:19] to start from scratch with your model
+[06:21] you often have to throw give it a bunch
+[06:23] of training data for it to start to grow
+[06:26] and maintain some of his expertise uh to
+[06:29] go so flexibility the ability to put
+[06:32] data in the ability to scale to millions
+[06:34] or billions of data points and once that
+[06:37] data is in let's not forget the Speed
+[06:40] and
+[06:42] Performance of everything here being
+[06:44] able to index a lot of these vectors
+[06:46] these embeddings being able to query in
+[06:48] a low latency mode since it's all in a
+[06:51] numerical format it's very easy to to uh
+[06:55] run queries uh the large language models
+[06:57] to um if you are in chat B is trying to
+[07:00] take the conversation and compare it out
+[07:02] and do some comparison it's going to
+[07:04] leverage this Vector database to put
+[07:06] save points if I want to call them that
+[07:08] or certain like uh you could probably
+[07:10] just say like a cache of of of of data
+[07:13] that it can use to make that operation
+[07:16] go that algorithm work and whatever the
+[07:19] workflow you have uh to really perform
+[07:22] like it should so this has been Vector
+[07:24] databases I'm always an advocate of
+[07:27] having your polyglot meaning that your
+[07:29] architecture can have many different
+[07:32] types of Technologies multiple databases
+[07:34] as a matter of fact you really don't
+[07:36] have to always depend on one type of
+[07:39] database but one thing we can agree
+[07:41] we're all you're all technologist like
+[07:44] myself you all are starting to think
+[07:46] about how you can Infuse AI into your
+[07:48] architecture well I recommend that you
+[07:51] take that next step look at some of the
+[07:53] open source Technologies for Vector
+[07:55] databases and Get Off to the
+[07:58] Races thanks for watching in the
+[08:01] comments below let us know how you've
+[08:03] used Vector databases with your AI
+[08:06] projects and as always please remember
+[08:08] to like And
+[08:10] subscribe

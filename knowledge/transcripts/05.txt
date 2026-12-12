@@ -1,0 +1,138 @@
+What are Transformers?
+https://www.youtube.com/watch?v=ZXiruGOCn9s
+
+[00:01] no it's
+[00:02] it it's not those transformers but but
+[00:05] they can do some pretty cool things let
+[00:06] me show you so
+[00:09] why did the banana cross the road
+[00:12] because it was sick of being mashed
+[00:15] yeah i'm not sure that i quite get that
+[00:17] one and that's because it was created by
+[00:20] a computer i literally asked it to tell
+[00:24] me a joke
+[00:25] and this is what it came up with
+[00:27] specifically i used a gpt-3
+[00:31] or a generative pre-trained transformer
+[00:34] model the three here means that this is
+[00:37] the third generation
+[00:39] gpt-3 is an auto-regressive language
+[00:41] model that produces text that looks like
+[00:44] it was written by a human
+[00:46] gpt3 can write poetry craft emails and
+[00:51] evidently come up with its own jokes
+[00:54] off you go
+[00:55] now
+[00:56] while our banana joke isn't exactly
+[00:59] funny it does fit the typical pattern of
+[01:01] a joke with a setup and a punch line and
+[01:03] sort of kind of makes sense i mean who
+[01:05] wouldn't cross the road to avoid getting
+[01:06] mashed but look gpt3 is just one example
+[01:10] of
+[01:11] a transformer
+[01:17] something that transforms from one
+[01:20] sequence into another and language
+[01:24] translation is just a great example
+[01:26] perhaps we want to take a sentence of
+[01:30] why did
+[01:33] the banana
+[01:37] cross the road
+[01:41] and we want to take that
+[01:44] english phrase and translate it into
+[01:47] french
+[01:48] well transformers consist of two parts
+[01:51] there is an encoder
+[01:55] and there is a decoder
+[02:03] the encoder works on the input
+[02:07] sequence
+[02:08] and the
+[02:10] decoder operates on the target
+[02:13] output sequence
+[02:16] now on the face of it translation seems
+[02:18] like little more than just like a basic
+[02:20] lookup task so
+[02:22] convert the y
+[02:24] here of our english sentence to the
+[02:27] french equivalent of porcua
+[02:30] but of course
+[02:32] language translation doesn't really work
+[02:35] that way things like word order in terms
+[02:37] of phrase often mix things up and the
+[02:40] way transformers work is through
+[02:42] sequence to sequence learning where the
+[02:45] transformer takes a sequence of tokens
+[02:48] in this case words in a sentence and
+[02:51] predicts the next word in the output
+[02:53] sequence
+[02:54] it does this through iterating through
+[02:57] encoder layers so the encoder generates
+[03:00] encodings that define which part of the
+[03:03] input sequence are relevant to each
+[03:05] other and then passes these encodings to
+[03:08] the next encoder layer the decoder takes
+[03:11] all of these encodings and uses their
+[03:13] derived context to generate the output
+[03:15] sequence
+[03:17] now transformers are a form of semi
+[03:21] supervised learning
+[03:30] by semi sequence semi-supervised we mean
+[03:33] that they are pre-trained in an
+[03:35] unsupervised manner with a large
+[03:38] unlabeled data set and then they're
+[03:40] fine-tuned through supervised training
+[03:43] to get them to perform better now in
+[03:46] previous videos i've talked about other
+[03:48] machine learning algorithms that handle
+[03:50] sequential input like natural language
+[03:52] for example there are recurrent neural
+[03:55] networks or rnns
+[03:57] what makes transformers a little bit
+[04:00] different is they do not necessarily
+[04:02] process data in order
+[04:04] transformers use something called an
+[04:06] attention mechanism
+[04:12] and this provides context around items
+[04:14] in the input sequence so rather than
+[04:17] starting our translation with the word
+[04:18] why because it's at the start of the
+[04:20] sentence the transformer attempts to
+[04:22] identify the context that bring meaning
+[04:25] in each word in the sequence and it's
+[04:28] this attention mechanism that gives
+[04:30] transformers a huge leg up over
+[04:32] algorithms like rnn that must run in
+[04:34] sequence
+[04:35] transformers run multiple sequences
+[04:39] in
+[04:40] parallel
+[04:42] and this vastly speeds up training times
+[04:46] so beyond translations what can
+[04:48] transformers be applied to well document
+[04:51] summaries they're another great example
+[04:53] you can like feed in a whole article as
+[04:56] the input sequence and then generate an
+[04:59] output sequence
+[05:00] that's going to really just be a couple
+[05:02] of sentences that summarize the main
+[05:05] points
+[05:06] transformers can create whole new
+[05:08] documents of their own for example like
+[05:10] write a whole blog post and beyond just
+[05:12] language transformers have done things
+[05:15] like learn to play chess and perform
+[05:17] image processing that even rivals the
+[05:19] capabilities of convolutional neural
+[05:21] networks
+[05:22] look transformers are a powerful deep
+[05:25] learning model and thanks to how the
+[05:27] attention mechanism can be paralyzed are
+[05:30] getting better all the time and who
+[05:31] knows pretty soon maybe they'll even be
+[05:34] able to pull off banana jokes that
+[05:36] are actually funny
+[05:40] if you have any questions please drop us
+[05:41] a line below and if you want to see more
+[05:44] videos like this in the future please
+[05:46] like and subscribe
+[05:47] thanks for watching
